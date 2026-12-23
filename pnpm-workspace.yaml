@@ -1,8 +1,8 @@
 overrides:
   esbuild: 0.28.2
   nanoid: 3.3.20
-  postcss: 8.5.33
-  vite: 8.3.8
+  postcss: 8.5.35
+  vite: 8.4.5
 
 onlyBuiltDependencies:
   - esbuild
